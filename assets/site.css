@@ -1,0 +1,16 @@
+@font-face{font-family:Archivo;src:url(/assets/Archivo-Variable.ttf) format("truetype");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#121110;color:#D5D2CA;font:17px/1.65 Archivo,system-ui,sans-serif}
+main,header,footer{max-width:44rem;margin:0 auto;padding:0 1.5rem}
+header{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:2rem;padding-bottom:2rem}
+header a{display:flex;align-items:center;gap:.75rem;color:#ECEAE4;font-weight:600;text-decoration:none}
+header img{width:40px;height:40px;border-radius:9px}
+header a.lang{font-weight:500;font-size:.95rem;color:#D5D2CA;text-decoration:underline;text-underline-offset:.2em}
+h1,h2,h3{color:#ECEAE4;line-height:1.2;text-wrap:balance}
+h1{font-size:2.1rem;letter-spacing:-.02em;margin:1.5rem 0 1rem}
+h2{font-size:1.35rem;margin:2.75rem 0 .75rem}
+h3{font-size:1.1rem;margin:2rem 0 .5rem}
+p{margin:0 0 1rem}ul{margin:0 0 1rem;padding-left:1.25rem}li{margin:.4rem 0}
+a{color:#ECEAE4;text-underline-offset:.2em}a:focus-visible{outline:2px solid #ECEAE4;outline-offset:3px}
+code{font-size:.92em;background:#23211F;padding:.1em .35em;border-radius:4px}
+footer{padding-top:3rem;padding-bottom:3rem;color:#9A958C;font-size:.95rem}
